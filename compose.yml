@@ -3,7 +3,7 @@ services:
     build:
       context: .
     container_name: dinp
-    image: ghcr.io/hyper-w/dinp:ubuntu
+    image: ghcr.io/hyper-w/dinp:debian
     privileged: true
     cgroup: host
     tty: true
